@@ -24,10 +24,17 @@
 - BibLaTeX, norma ISO 690 (nastaveno v šabloně), záznamy do `bibliografie.bib`.
 - Každé faktické tvrzení musí mít citaci. **Nikdy nevymýšlej** zdroje, autory, DOI ani čísla stránek; když zdroj nemáš ověřený, napiš to a navrhni, kde ho hledat.
 - Upřednostňuj primární zdroje: RFC, oficiální specifikace (GraphQL spec, gRPC/Protobuf dokumentace), Fieldingova disertace, OWASP API Security Top 10, recenzované články.
-- Ukázkové záznamy šablony z `bibliografie.bib` postupně odstraň.
+
+## Postup práce na kapitole
+Text píšu já, Claude mi pomáhá se zdroji a s review. Pro každou kapitolu postupujeme takto:
+1. **Návrh studia:** Claude navrhne konkrétní zdroje k aktuální kapitole, včetně stránek a kapitol, které si mám prostudovat. Zdroje hledáme jen k aktuální kapitole, ne dopředu.
+2. **Psaní:** text kapitoly sepíšu a dám dohromady sám.
+3. **Review:** Claude udělá review mého textu (odbornost, srozumitelnost, styl, logika, chybějící citace) a navrhne úpravy. Text sám nepřepisuje.
+4. **Citace a zdroje:** doplníme citace do textu a záznamy do `bibliografie.bib` a použité zdroje uložíme do `Zdroje/<název kapitoly>/`.
+
+Šablonu (ukázkový text, ukázková bibliografie) zatím nečistíme.
 
 ## Jak se mnou pracovat
 - Odpovídej stručně a přehledně: nejdřív výsledek, pak jen to nejnutnější. Žádné dlouhé seznamy možností ani zbytečné detaily, ať mě to kognitivně nezahlcuje. Víc rozveď, až když se zeptám.
-- Než napíšeš delší pasáž, krátce navrhni osnovu podkapitoly.
 - Nepřepisuj můj existující text bez vyzvání; navrhuj změny a vysvětli proč.
 - Změny dělej ve větvi a posílej jako pull request, ne přímo do `main`.
