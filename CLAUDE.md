@@ -17,7 +17,7 @@
 - Odborný, věcný styl; neosobní formulace nebo 1. osoba množného čísla („v této kapitole popíšeme…“). Žádný marketingový tón.
 - Anglický termín uveď při prvním výskytu v závorce, např. „nadměrné načítání (over-fetching)“; dál používej konzistentně jeden výraz.
 - Kapitoly REST, GraphQL a gRPC piš se stejnými podnadpisy, aby bylo srovnání férové.
-- České typografické zvyklosti: `\uv{…}` pro uvozovky, nezlomitelné mezery po jednopísmenných předložkách (`v~`, `s~`, `k~`), `--` pro pomlčku v rozsazích.
+- České typografické zvyklosti: `\uv{…}` pro uvozovky, `--` pro pomlčku v rozsazích. Nezlomitelné mezery (`~`) nepoužívat nikde.
 - Kód sázej prostředím `kicode`, obrázky a tabulky s popiskem a odkazem v textu.
 
 ## Citace a zdroje
