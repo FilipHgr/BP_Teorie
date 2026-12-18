@@ -160,22 +160,6 @@
 
 % Teoretická část
 \section{Webová API a komunikace}
-
-\subsection{Vývoj protokolu HTTP}
-
-Základem většiny současné webové komunikace je protokol HTTP (Hypertext Transfer Protocol). Jeho první podobu popsal Tim Berners-Lee v roce 1991 jako součást projektu World Wide Web. Cílem byl jednoduchý a snadno rozšiřitelný protokol, který měl umožnit přenos souborů, vyhledávání v indexu hypertextového archivu, vyjednání formátu dat a přesměrování klienta na jiný server \cite{grigorik2013http}.
-
-Původní protokol byl záměrně minimalistický. Požadavek klienta tvořil jediný řádek textu v kódování ASCII s metodou GET a cestou k dokumentu, odpovědí serveru byl samotný dokument v jazyce HTML a po jeho přenosu server spojení ukončil. Protože šlo jen o podmnožinu zamýšleného protokolu, začalo se pro tuto podobu až dodatečně a neoficiálně používat označení HTTP/0.9 \cite{grigorik2013http}.
-
-S rychlým rozšířením webu v polovině 90. let přestala tato podoba stačit. Rozšíření, která mezitím vznikla v jednotlivých implementacích, shrnul v roce 1996 dokument RFC 1945 popisující HTTP/1.0 \cite{rfc1945}. Ten má pouze informační status a sám uvádí, že nespecifikuje žádný internetový standard, nýbrž popisuje tehdy běžnou praxi \cite{rfc1945}. Oproti předchozí verzi zavedlo HTTP/1.0 zejména tyto změny \cite{grigorik2013http}:
-\begin{itemize}
-  \item požadavek obsahuje verzi protokolu a může obsahovat hlavičková pole,
-  \item odpověď začíná stavovým řádkem se stavovým kódem a má vlastní hlavičková pole,
-  \item obsah odpovědi není omezen na hypertext, jeho typ určuje hlavička \uv{Content-Type}.
-\end{itemize}
-
-Spojení se však i nadále navazovalo pro každý požadavek zvlášť a po odeslání odpovědi se ukončovalo \cite{rfc1945}. Navazování nového spojení TCP pro každý požadavek představovalo výraznou výkonnostní zátěž \cite{grigorik2013http}, kterou řešily až další verze protokolu.
-
 \section{REST}
  \subsection{Princip a architektonická omezení}
  \subsection{Datový model a kontrakt}
